@@ -16,6 +16,8 @@ h1,h2{font:700 1em/1 var(--script);text-wrap:balance}
 .road a:focus-visible{outline-offset:-8px;outline-color:var(--road);box-shadow:none}
 
 .curb{height:270vh;height:270svh;position:relative;background:var(--night)}
+/* a thumb flick travels much farther than a mouse wheel, so touch screens get a longer evening */
+@media (pointer:coarse){.curb{height:430vh;height:430svh}}
 .shot{--sky:#837ea4;--rd:#85695e}.stage .night,.stage .lit{--sky:#0f2753;--rd:#343e4f}.stage .morn{--sky:#becfdc;--rd:#8e8f8d}
 .stage{--sign:22vw;position:sticky;top:0;height:calc(100vh - var(--bar));height:calc(100svh - var(--bar));min-height:36vw;overflow:hidden}
 .shot{position:absolute;inset:0;background:var(--sky)}.shot i{position:absolute;left:0;bottom:0;width:100%;aspect-ratio:16/9;background-position:center;background-size:100% 100%;-webkit-mask:linear-gradient(transparent,#000 22%);mask:linear-gradient(transparent,#000 22%)}
